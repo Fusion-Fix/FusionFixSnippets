@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/snippets.schema.json",
+  "game": {
+    "id": "deadrising4",
+    "title": "Dead Rising 4",
+    "exe": ["deadrising4.exe"],
+    "arch": "x64",
+    "loader": "dinput8.dll",
+    "steamAppId": 543460
+  },
+  "snippets": [
+    {
+      "id": "DeadRising4.LooseFileLimit",
+      "file": "LooseFileLimit.cxx",
+      "title": "No crash with many unpacked files",
+      "description": "Fixes the crash at startup when the data and update folders together hold more than 50000 files.",
+      "folder": "scripts",
+      "loader": "10.0.1",
+      "author": "ThirteenAG",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/snippets.schema.json",
+  "game": {
+    "id": "deadrising2otr",
+    "title": "Dead Rising 2: Off the Record",
+    "exe": ["deadrising2otr.exe"],
+    "arch": "win32",
+    "loader": "dinput8.dll",
+    "steamAppId": 45770
+  },
+  "snippets": [
+    {
+      "id": "DeadRising2OTR.LooseFileLimit",
+      "file": "LooseFileLimit.cxx",
+      "title": "No crash with many unpacked files",
+      "description": "Fixes the crash at startup when the data and update folders together hold more than 6912 files.",
+      "folder": "scripts",
+      "loader": "10.0.1",
+      "author": "ThirteenAG",
+      "default": true
+    }
+  ]
+}
